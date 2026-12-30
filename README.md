@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [Статистика на сайте](https://esimtotrip.com/data#statistics) · [DOI выпуска](https://doi.org/10.5281/zenodo.25804935) · [Словарь полей](FIELDS.md)
 
+[Каталог с графиком](https://esimtotrip.github.io/#orders) · [Kaggle](https://www.kaggle.com/datasets/esimtotrip/travel-esim-orders-top-ups-and-delivery-times) · [Hugging Face](https://huggingface.co/datasets/esimtotrip/travel-esim-orders) · [Все выпуски на Zenodo](https://doi.org/10.5281/zenodo.25804934)
+
 С 8 сентября по 30 декабря 2026 года eSIMtoTrip выполнил **761 заказ**, включая **82 пополнения**. В 679 заказах на новые карты выдано **704 eSIM**. В 17 заказах на несколько карт было 42 eSIM. Последний день охвачен частично.
 
 | Что можно узнать | Результат | Данные |

@@ -2,6 +2,8 @@
 
 [Русский](README.md) · [Live statistics](https://esimtotrip.com/data#statistics) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25804935) · [Field dictionary](FIELDS.md)
 
+[Chart and downloads](https://esimtotrip.github.io/en/#orders) · [Kaggle](https://www.kaggle.com/datasets/esimtotrip/travel-esim-orders-top-ups-and-delivery-times) · [Hugging Face](https://huggingface.co/datasets/esimtotrip/travel-esim-orders) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25804934)
+
 Between 8 September and 30 December 2026, eSIMtoTrip completed **761 orders**, including **82 top-ups**. The 679 new eSIM orders delivered **704 profiles**. Seventeen orders included multiple profiles and accounted for 42 eSIMs.
 
 | Question | Finding or coverage | CSV |
