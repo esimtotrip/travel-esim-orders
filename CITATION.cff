@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the versioned dataset and indicate any changes."
+title: "Travel eSIM orders, top-ups and delivery times from eSIMtoTrip"
+type: dataset
+authors:
+  - name: "eSIMtoTrip"
+    website: "https://esimtotrip.com/"
+version: "2026.12.30-183512"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25804935"
+repository: "https://zenodo.org/records/25804935"
+url: "https://esimtotrip.com/data#statistics"
+repository-code: "https://github.com/esimtotrip/travel-esim-orders"
+license: CC-BY-4.0

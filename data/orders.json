@@ -1,0 +1,349 @@
+{
+  "asOf": "2026-12-30T18:35:12.722Z",
+  "destinations": [
+    {
+      "code": "TR",
+      "profiles": 123
+    },
+    {
+      "code": "CN",
+      "profiles": 108
+    },
+    {
+      "code": "TH",
+      "profiles": 94
+    }
+  ],
+  "durations": [
+    {
+      "days": 30,
+      "profiles": 345
+    },
+    {
+      "days": 7,
+      "profiles": 96
+    },
+    {
+      "days": 1,
+      "profiles": 58
+    }
+  ],
+  "esimOrders": 679,
+  "from": "2026-09-08",
+  "multiProfileEsims": 42,
+  "multiProfileOrders": 17,
+  "orderTimesExcludeTopUps": true,
+  "orders": 761,
+  "profiles": 704,
+  "sales": {
+    "bundles": [
+      {
+        "days": 30,
+        "mb": 10240,
+        "n": 100
+      },
+      {
+        "days": 30,
+        "mb": 5120,
+        "n": 95
+      },
+      {
+        "days": 30,
+        "mb": 20480,
+        "n": 75
+      },
+      {
+        "days": 7,
+        "mb": 1024,
+        "n": 66
+      },
+      {
+        "days": 1,
+        "mb": 0,
+        "n": 44
+      },
+      {
+        "days": 15,
+        "mb": 3072,
+        "n": 36
+      },
+      {
+        "days": 5,
+        "mb": 3072,
+        "n": 29
+      },
+      {
+        "days": 30,
+        "mb": 3072,
+        "n": 25
+      },
+      {
+        "days": 20,
+        "mb": 15360,
+        "n": 22
+      }
+    ],
+    "countries": [
+      {
+        "code": "TR",
+        "n": 119
+      },
+      {
+        "code": "CN",
+        "n": 107
+      },
+      {
+        "code": "TH",
+        "n": 88
+      },
+      {
+        "code": "EG",
+        "n": 57
+      },
+      {
+        "code": "VN",
+        "n": 48
+      },
+      {
+        "code": "AE",
+        "n": 39
+      },
+      {
+        "code": "KZ",
+        "n": 26
+      },
+      {
+        "code": "BY",
+        "n": 23
+      }
+    ],
+    "delivery": {
+      "medianSec": 11,
+      "n": 679,
+      "p90Sec": 30,
+      "within2": 678,
+      "within5": 678,
+      "withinMinute": 671
+    },
+    "hours": [
+      {
+        "n": 159,
+        "slot": 1
+      },
+      {
+        "n": 131,
+        "slot": 2
+      },
+      {
+        "n": 171,
+        "slot": 3
+      },
+      {
+        "n": 126,
+        "slot": 4
+      },
+      {
+        "n": 92,
+        "slot": 5
+      }
+    ],
+    "issuance": {
+      "issued": 662,
+      "n": 662,
+      "withoutProfile": 0
+    },
+    "regions": [
+      {
+        "n": 525,
+        "region": "asia"
+      },
+      {
+        "n": 66,
+        "region": "africa"
+      },
+      {
+        "n": 60,
+        "region": "europe"
+      }
+    ],
+    "sizes": [
+      {
+        "mb": 5120,
+        "n": 128
+      },
+      {
+        "mb": 10240,
+        "n": 110
+      },
+      {
+        "mb": 3072,
+        "n": 102
+      },
+      {
+        "mb": 0,
+        "n": 89
+      },
+      {
+        "mb": 1024,
+        "n": 87
+      },
+      {
+        "mb": 20480,
+        "n": 78
+      },
+      {
+        "mb": 15360,
+        "n": 24
+      }
+    ],
+    "weekdays": [
+      {
+        "n": 94,
+        "weekday": 1
+      },
+      {
+        "n": 98,
+        "weekday": 2
+      },
+      {
+        "n": 100,
+        "weekday": 3
+      },
+      {
+        "n": 88,
+        "weekday": 4
+      },
+      {
+        "n": 104,
+        "weekday": 5
+      },
+      {
+        "n": 103,
+        "weekday": 6
+      },
+      {
+        "n": 92,
+        "weekday": 7
+      }
+    ],
+    "weeks": [
+      {
+        "from": "2026-10-19",
+        "n": 47,
+        "regions": [
+          {
+            "n": 34,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-10-25"
+      },
+      {
+        "from": "2026-11-02",
+        "n": 37,
+        "regions": [
+          {
+            "n": 21,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-11-08"
+      },
+      {
+        "from": "2026-11-09",
+        "n": 47,
+        "regions": [
+          {
+            "n": 23,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-11-15"
+      },
+      {
+        "from": "2026-11-16",
+        "n": 31,
+        "regions": [
+          {
+            "n": 21,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-11-22"
+      },
+      {
+        "from": "2026-11-23",
+        "n": 56,
+        "regions": [
+          {
+            "n": 39,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-11-29"
+      },
+      {
+        "from": "2026-11-30",
+        "n": 81,
+        "regions": [
+          {
+            "n": 71,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-12-06"
+      },
+      {
+        "from": "2026-12-07",
+        "n": 86,
+        "regions": [
+          {
+            "n": 74,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-12-13"
+      },
+      {
+        "from": "2026-12-14",
+        "n": 77,
+        "regions": [
+          {
+            "n": 67,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-12-20"
+      },
+      {
+        "from": "2026-12-21",
+        "n": 105,
+        "regions": [
+          {
+            "n": 88,
+            "region": "asia"
+          }
+        ],
+        "through": "2026-12-27"
+      }
+    ]
+  },
+  "through": "2026-12-30",
+  "topUps": 82,
+  "topUpsAsOf": "2026-12-30T18:08:23.000Z",
+  "version": 3,
+  "volumes": [
+    {
+      "megabytes": 5120,
+      "profiles": 129
+    },
+    {
+      "megabytes": 10240,
+      "profiles": 111
+    },
+    {
+      "megabytes": 3072,
+      "profiles": 104
+    }
+  ]
+}

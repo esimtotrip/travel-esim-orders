@@ -1,0 +1,2 @@
+﻿from_msk,through_msk,issuance_as_of_utc,topups_as_of_utc,orders,new_esim_orders,topups,profiles,multi_profile_orders,multi_profile_esims,time_scope,delivery_n,within_60s,within_120s,within_300s,median_seconds,p90_seconds,eligible_24h,issued_all_24h,issued_none_24h
+2026-09-08,2026-12-30,2026-12-30T18:35:12.722Z,2026-12-30T18:08:23.000Z,761,679,82,704,17,42,new_esim_orders,679,671,678,678,11,30,662,662,0
